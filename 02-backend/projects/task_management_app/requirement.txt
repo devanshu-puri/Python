@@ -1,0 +1,9 @@
+fastapi==0.165.2
+SQLAlchemy==2.1.10
+pydantic==2.14.4
+pydantic-settings==2.16.4
+PyJWT==2.15.1
+pwdlib==0.4.2
+psycopg[binary]==3.3.10
+uvicorn==0.56.0
+python-dotenv==1.2.4
